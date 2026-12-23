@@ -1,3 +1,5 @@
+package other;
+
 public class BinarySearch {
     public static void main(String[] args) {
         int[] sortedArray = {3, 6, 9, 12, 15};
